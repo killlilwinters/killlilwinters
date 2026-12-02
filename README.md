@@ -2,16 +2,16 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=killlilwinters&style=flat-square&color=blue)
 
 ## 🚀 About Me
-- 💻 Aspiring iOS Developer.
-- 🎓 Studying Automation and Robotics.
-- 🌱 Learning advanced SwiftUI, CoreData, Firebase, Swift Testing, Combine.
-- 💡 Interested in AI and video technologies.
+- 💻 iOS Developer delivering production apps and features alongside AI agents at [You are launched](https://github.com/urlaunched-com).
+- 🎓 Studying Automation and Robotics at [NURE](https://nure.ua/en/).
+- 🤖 Building with T3 Code agents, crafting agent skills, contributing to open source, and continuously honing AI-assisted workflows and pipelines.
+- 💡 Interested in all things mobile (iOS, Android, and mobile systems) and video technologies (codecs, containers, and more).
 - 📍 Based in Kharkiv, Ukraine.
 
 ## 🔧 Tech Stack
 - **Languages**: ![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-- **Frameworks**: ![SwiftUI](https://img.shields.io/badge/-SwiftUI-0078D7?style=flat-square&logo=swift&logoColor=white) ![SwiftData](https://img.shields.io/badge/-SwiftData-FA7343?style=flat-square&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/-UIKit-2396F3?style=flat-square&logo=swift&logoColor=white) ![Combine](https://img.shields.io/badge/-Combine-FA7343?style=flat-square&logo=swift&logoColor=white)
-- **Tools**: ![SwiftLint](https://img.shields.io/badge/-SwiftLint-0096D6?style=flat-square&logo=swift&logoColor=white) ![Xcode](https://img.shields.io/badge/-Xcode-1575F9?style=flat-square&logo=xcode&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+- **Frameworks**: ![SwiftUI](https://img.shields.io/badge/-SwiftUI-0078D7?style=flat-square&logo=swift&logoColor=white) ![UIKit](https://img.shields.io/badge/-UIKit-2396F3?style=flat-square&logo=swift&logoColor=white) ![Combine](https://img.shields.io/badge/-Combine-FA7343?style=flat-square&logo=swift&logoColor=white) ![SwiftData](https://img.shields.io/badge/-SwiftData-FA7343?style=flat-square&logo=swift&logoColor=white) ![CoreData](https://img.shields.io/badge/-CoreData-0078D7?style=flat-square&logo=apple&logoColor=white) ![Swift Testing](https://img.shields.io/badge/-Swift_Testing-FA7343?style=flat-square&logo=swift&logoColor=white) ![AVFoundation](https://img.shields.io/badge/-AVFoundation-1C1C1E?style=flat-square&logo=apple&logoColor=white) ![WidgetKit](https://img.shields.io/badge/-WidgetKit-0078D7?style=flat-square&logo=apple&logoColor=white) ![StoreKit](https://img.shields.io/badge/-StoreKit-0D96F6?style=flat-square&logo=apple&logoColor=white) ![CoreLocation](https://img.shields.io/badge/-CoreLocation-34C759?style=flat-square&logo=apple&logoColor=white) ![MapKit](https://img.shields.io/badge/-MapKit-34C759?style=flat-square&logo=apple&logoColor=white)
+- **Tools**: ![T3 Code](https://img.shields.io/badge/-T3_Code-18181B?style=flat-square) ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Codex](https://img.shields.io/badge/-Codex-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/-Antigravity-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![Xcode](https://img.shields.io/badge/-Xcode-1575F9?style=flat-square&logo=xcode&logoColor=white) ![SwiftLint](https://img.shields.io/badge/-SwiftLint-0096D6?style=flat-square&logo=swift&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## 🌟 Featured Projects
 <table>
