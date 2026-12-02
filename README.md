@@ -114,6 +114,14 @@
   </tr>
 </table>
 
+## ⭐ Most Starred Repositories
+
+| Repository | Stars | About |
+| --- | --- | --- |
+| [StayFocused-ScreenTimeAPI](https://github.com/killlilwinters/StayFocused-ScreenTimeAPI) | [![StayFocused GitHub stars](https://img.shields.io/github/stars/killlilwinters/StayFocused-ScreenTimeAPI?style=flat)](https://github.com/killlilwinters/StayFocused-ScreenTimeAPI/stargazers) | Focus timer that shields selected apps using Apple’s Screen Time API. |
+| [SwiftDataConcurrency](https://github.com/killlilwinters/SwiftDataConcurrency) | [![SwiftDataConcurrency GitHub stars](https://img.shields.io/github/stars/killlilwinters/SwiftDataConcurrency?style=flat)](https://github.com/killlilwinters/SwiftDataConcurrency/stargazers) | Demo of SwiftData’s `ModelActor` with Swift concurrency. |
+| [SwiftUITinkering](https://github.com/killlilwinters/SwiftUITinkering) | [![SwiftUITinkering GitHub stars](https://img.shields.io/github/stars/killlilwinters/SwiftUITinkering?style=flat)](https://github.com/killlilwinters/SwiftUITinkering/stargazers) | SwiftUI experiments for ideas I’m considering for my apps. |
+
 ## 🛠️ Hobby Projects
 Side projects, Android/Linux tinkering on Xiaomi Mi 11 (`venus`), and LLM-assisted builds.
 
