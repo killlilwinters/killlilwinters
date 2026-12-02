@@ -1,6 +1,9 @@
 # Hi there, I'm Max! 👋
 ![Profile Views](https://komarev.com/ghpvc/?username=killlilwinters&style=flat-square&color=blue)
 
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=killlilwinters&theme=radical)
+![GitHub Streak](https://streak-stats.demolab.com/?user=killlilwinters&theme=radical)
+
 ## 🚀 About Me
 - 💻 iOS Developer delivering production apps and features alongside AI agents at [You are launched](https://github.com/urlaunched-com).
 - 🎓 Studying Automation and Robotics at [NURE](https://nure.ua/en/).
@@ -216,8 +219,5 @@ Summarize text locally on iOS/macOS using MLX.
 - 🧭 **[NavigationTests-SwiftUI](https://github.com/killlilwinters/NavigationTests-SwiftUI)**
 Modern SwiftUI navigation using a custom coordinator pattern.
 
-## 📈 GitHub Stats
-![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=killlilwinters&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com/?user=killlilwinters&theme=radical)
 ---
 ### Back to business! 🗣️
