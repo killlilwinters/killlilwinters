@@ -33,7 +33,16 @@
     </td>
     <td valign="top">
       <strong>🌐 <a href="https://github.com/Maks-Jago/SwiftUI-UDF">SwiftUI-UDF</a></strong><br/>
-      Contributed concurrency and reducer fixes, feature modularization, container lifecycle improvements, and TestStore lifecycle controls.
+      Co-designed and implemented the modular architecture, alongside concurrency and reducer fixes, container lifecycle improvements, and TestStore lifecycle controls.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="80">
+      <img alt="UDF-logo" src="https://github.com/user-attachments/assets/bfb4e4da-f2f1-43ec-a804-b51f7c5e4ffd" width="70" />
+    </td>
+    <td valign="top">
+      <strong>🌐 <a href="https://github.com/urlaunched-com/SwiftUI-UDF-ExampleProject">SwiftUI-UDF Example Project</a></strong><br/>
+      Contributed to <a href="https://github.com/urlaunched-com/SwiftUI-UDF-ExampleProject/pull/6">ongoing modularization work</a>, separating the app into feature packages.
     </td>
   </tr>
   <tr>
