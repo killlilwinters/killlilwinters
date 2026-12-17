@@ -33,7 +33,32 @@
     </td>
     <td valign="top">
       <strong>🌐 <a href="https://github.com/Maks-Jago/SwiftUI-UDF">SwiftUI-UDF</a></strong><br/>
-      Contributed concurrency crash fixes in the Combine layer and improved testability of the UDF architecture by introducing bindable flow lifecycle controls to TestStore.
+      Contributed concurrency and reducer fixes, feature modularization, container lifecycle improvements, and TestStore lifecycle controls.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="80">
+      <img alt="UDF-logo" src="https://github.com/user-attachments/assets/bfb4e4da-f2f1-43ec-a804-b51f7c5e4ffd" width="70" />
+    </td>
+    <td valign="top">
+      <strong>🌐 <a href="https://github.com/urlaunched-com/UDFMacros">UDFMacros</a></strong><br/>
+      Added public and package access support to AutoEquatable and AutoHashable, and updated SwiftUI-UDF 2 compatibility.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="80">
+      <img alt="UDF-logo" src="https://github.com/user-attachments/assets/bfb4e4da-f2f1-43ec-a804-b51f7c5e4ffd" width="70" />
+    </td>
+    <td valign="top">
+      <strong>🌐 <a href="https://github.com/urlaunched-com/UDFCrashlyticsLogger">UDFCrashlyticsLogger</a> &amp; <a href="https://github.com/urlaunched-com/UDFAnalytics">UDFAnalytics</a></strong><br/>
+      Improved Crashlytics action logging and updated both packages for SwiftUI-UDF 2 compatibility.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="80"></td>
+    <td valign="top">
+      <strong>🌐 <a href="https://github.com/Maks-Jago/SwiftUIKit">SwiftUIKit</a> &amp; <a href="https://github.com/Maks-Jago/SwiftFoundation">SwiftFoundation</a></strong><br/>
+      Added deep link handling, fixed external display window selection, and improved image resizing and screen scale handling.
     </td>
   </tr>
   <tr>
@@ -126,6 +151,13 @@
 Side projects, Android/Linux tinkering on Xiaomi Mi 11 (`venus`), and LLM-assisted builds.
 
 <table>
+  <tr>
+    <td valign="top" width="80"></td>
+    <td valign="top">
+      <strong><a href="https://github.com/killlilwinters/swiftui-udf-expert">SwiftUI-UDF Expert</a></strong><br/>
+      Agent skill with architecture guidance and references for building apps with SwiftUI-UDF.
+    </td>
+  </tr>
   <tr>
     <td valign="top" width="80">
       <img alt="AgendaNURE iOS logo" src="https://github.com/user-attachments/assets/2997f5dc-6e2a-48e9-afc4-1294cd287e95" width="70" />
